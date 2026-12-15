@@ -1199,3 +1199,5 @@ static const struct proc_ops rndis_proc_ops = {
 #define	NAME_TEMPLATE "driver/rndis-%03d"
 
 #endif /* CONFIG_USB_GADGET_DEBUG_FILES */
+
+#QC SPECIFIC COMMENTS
